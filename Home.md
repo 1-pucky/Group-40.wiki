@@ -1,0 +1,3 @@
+The white Rabbit website will not be limited to the white Rabbit brand, it also provides women with skincare services, including feedback on suitable for women's skin, skincare introduction. The site features a white Rabbit milk cream for women.
+
+Our target customers are not just people who buy the brand White Rabbit, we also created a website that everyone can use and find valuable information about skin care products, it is not just a brand.
