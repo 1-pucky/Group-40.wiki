@@ -1,1 +1,1 @@
-[Gantt chart](https://ufile.io/r1i8qt77)
+[Gant chart](https://github.com/1-pucky/Group-40/blob/main/Agile%20Gantt%20chart(2).pdf)
