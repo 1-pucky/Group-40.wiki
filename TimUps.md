@@ -1,1 +1,1 @@
-[TimUps](https://zyu.eit.ac.nz/pluginfile.php/2716/mod_forum/post/1572/index.html)
+[TinUps](https://1-pucky.github.io/11/)
